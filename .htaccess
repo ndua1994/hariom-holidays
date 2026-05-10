@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# IMPORTANT for subfolder
+RewriteBase /hariom-holiday/
+
+# ----------------------------------
+# About Us
+# ----------------------------------
+RewriteRule ^about-us/?$ about-us.php [NC,L]
+
+# ----------------------------------
+# Packages
+# ----------------------------------
+RewriteRule ^packages/?$ package.php [NC,L]
+
+# City wise packages
+RewriteRule ^packages/([A-Za-z0-9\-]+)/?$ package-detail.php?city=$1 [NC,L,QSA]
+
+# ----------------------------------
+# Blog
+# ----------------------------------
+RewriteRule ^blog/?$ blog.php [NC,L]
+
+# ----------------------------------
+# Contact
+# ----------------------------------
+RewriteRule ^contact/?$ contact.php [NC,L]
+
+</IfModule>
